@@ -135,6 +135,7 @@ GameObject:
   - component: {fileID: 156201482}
   - component: {fileID: 156201484}
   - component: {fileID: 156201485}
+  - component: {fileID: 156201486}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -271,6 +272,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &156201486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 156201481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab55b445387e2c4797e99e95f2fb4ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  speed: 8
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -567,6 +581,7 @@ GameObject:
   - component: {fileID: 1193754293}
   - component: {fileID: 1193754292}
   - component: {fileID: 1193754291}
+  - component: {fileID: 1193754294}
   m_Layer: 0
   m_Name: AI
   m_TagString: Untagged
@@ -667,6 +682,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1193754294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1193754290}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aafcb1e0f3d6aec48a8aa7baf572787a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1204913822
 GameObject:
   m_ObjectHideFlags: 0
